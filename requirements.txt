@@ -1,0 +1,16 @@
+# Core runtime deps for the Gradio app (CPU)
+gradio==5.49.1
+huggingface_hub==0.36.0
+transformers==4.46.3
+tokenizers==0.20.3
+einops
+easydict
+addict
+Pillow
+numpy
+PyMuPDF
+img2pdf
+
+# Note: install PyTorch CPU wheels separately for your platform, e.g.:
+#   pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu
+
