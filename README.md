@@ -1,5 +1,7 @@
 DeepSeek-OCR Gradio (CPU)
 
+!! There is a bug in upload image. Use drag-drop image
+
 This repo sets up a local Gradio UI to run DeepSeek-OCR on CPU (Apple Silicon or Intel Mac). It downloads the official model from Hugging Face and applies small patches to enable CPU-only inference.
 
 Requirements
